@@ -725,7 +725,7 @@ if(!quieto) addEventListener('pointerdown',e=>{ if(e.pointerType!=='mouse') retu
 
 /* ---------- mercado: España en euros (index) y fuera de España en dólares (fuera-de-espana.html); el botón cambia sin recargar ---------- */
 (function(){
-  const base=root.dataset.base==='int', TIT=['Gestión de redes sociales, web y SEO con precios | Kairea','Manejo de redes sociales: precios en dólares | Kairea'], f=$('#flash'); let ft;
+  const base=root.dataset.base==='int', TIT=['Gestión de redes sociales, web y SEO con precios | Kairea','Redes sociales, web y SEO para negocios latinos | Kairea'], f=$('#flash'); let ft;
   function aplica(){ const it=kIsInt(), suyo=it===base; root.lang=it?'es-419':'es'; document.title=TIT[+it];
     $$('[data-alt]').forEach(e=>{ if(e._b===undefined) e._b=e.innerHTML; e.innerHTML=suyo?e._b:e.dataset.alt; });
     $$('[data-alt-href]').forEach(a=>{ if(!a._b) a._b=a.getAttribute('href'); a.setAttribute('href',suyo?a._b:a.dataset.altHref); });
