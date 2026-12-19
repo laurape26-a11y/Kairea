@@ -88,3 +88,20 @@ main>.fin .w{max-width:1240px}
 .tabla td:nth-child(n){font-weight:400;white-space:normal}
 .card{background:var(--terracota)}.card>div>img{background:var(--ink);padding:14px 20px;border-radius:14px;width:200px}
 .card .feed{width:400px}
+
+/* Fotos, portada con varias entradas y bloque «Sigue leyendo» */
+.ahead .foto{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:20px}
+.ahead.solo h1{max-width:15em}
+.entradas .w{grid-template-columns:1fr 1fr;gap:64px 5vw}
+.ent:first-of-type{grid-column:1/-1}
+.ent:not(:first-of-type){grid-template-columns:1fr;gap:20px;align-content:start}
+.ent:not(:first-of-type) h2{font-size:clamp(1.5rem,2.3vw,2rem);line-height:1.12}
+.sigue{background:var(--crema);color:var(--ink);padding:0 0 clamp(64px,10vh,112px)}
+.sigue .w{max-width:1240px}
+.sigue h2{font-weight:500;font-size:clamp(1.75rem,3vw,2.4rem);letter-spacing:-.028em;padding-top:44px;border-top:1px solid var(--linea);margin-bottom:26px}
+.sigue ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.sigue a{display:block;text-decoration:none}.sigue img{width:100%;height:auto;border-radius:14px;margin-bottom:14px}
+.sigue span{font-family:'Fraunces',serif;font-weight:500;font-size:1.3rem;line-height:1.2;letter-spacing:-.015em}
+.sigue a:hover span{text-decoration:underline;text-underline-offset:5px}
+@media(max-width:900px){.entradas .w,.ent:first-of-type{grid-template-columns:1fr}.sigue ul{grid-template-columns:1fr}.sigue a{display:grid;grid-template-columns:130px 1fr;gap:16px;align-items:center}.sigue img{margin:0}.sigue span{font-size:1.12rem}}
+.ahead.solo .sub+.dato{margin-top:22px}
