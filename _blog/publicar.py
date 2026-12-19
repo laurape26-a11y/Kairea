@@ -41,6 +41,9 @@ def enlaces(t, publicadas):
         a, txt = m.group(1), m.group(2)
         if a.startswith('http'):
             return f'<a href="{a}" target="_blank" rel="noopener">{txt}</a>'
+        if a.endswith('.html'):
+            a = '' if a == 'index.html' else a
+            return f'<a href="../../{a}">{txt}</a>'
         if a.startswith('#'):
             return f'<a href="../../{a}">{txt}</a>'
         if not (FUENTES / f'{a}.md').exists() and not (FUENTES / f'{a}.html').exists():
@@ -176,8 +179,8 @@ def pagina(e, publ):
     palabras = len(re.sub(r'<[^>]+>', ' ', cuerpo).split())
     cuerpo = re.sub(r'(\d) (€|%)', '\\1\u00a0\\2', enlaces(cuerpo, slugs))
     u, img = e['url'], f"{D}img/blog-{e['slug']}.jpg"
-    f = e['fecha'] + 'T09:00:00+01:00'
-    fm = e.get('actualizado', e['fecha']) + 'T09:00:00+01:00'
+    f = f"{e['fecha']}T{e.get('hora', '09:00')}:00+01:00"
+    fm = e['actualizado'] + 'T09:00:00+01:00' if 'actualizado' in e else f
     ld = {"@context": "https://schema.org", "@graph": [ORG, {
         "@type": "BlogPosting", "@id": u + "#articulo", "headline": e['h1'], "description": e['desc'],
         "image": {"@type": "ImageObject", "url": img, "width": 1200, "height": 630},
@@ -236,7 +239,7 @@ def portada(publ):
         "@type": "Blog", "@id": u + "#blog", "name": "Blog de Kairea", "url": u, "description": BD, "inLanguage": "es",
         "publisher": {"@id": D + "#estudio"}, "blogPost": [
             {"@type": "BlogPosting", "@id": e['url'] + "#articulo", "headline": e['h1'], "url": e['url'],
-             "datePublished": e['fecha'] + 'T09:00:00+01:00', "image": f"{D}img/blog-{e['slug']}.jpg"} for e in publ]},
+             "datePublished": f"{e['fecha']}T{e.get('hora', '09:00')}:00+01:00", "image": f"{D}img/blog-{e['slug']}.jpg"} for e in publ]},
         migas(('Inicio', D), ('Blog', u))]}
     items = ''.join(
         f'<article class="ent"><img src="{up}img/blog-{e["slug"]}.webp" width="1200" height="630" alt=""{" loading=" + chr(34) + "lazy" + chr(34) if i > 1 else ""}>'
