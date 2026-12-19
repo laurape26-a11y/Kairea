@@ -48,7 +48,7 @@ La última fila es la más incómoda y la más útil.
 3. Escribe una frase sobre qué tienen en común las primeras.
 4. Decide una cosa que repetir y una que dejar.
 5. Llévala a [[calendario-de-contenidos-redes-sociales|tu calendario de contenidos]] del mes siguiente.
-Y añade una pregunta que no está en ninguna aplicación: «¿cómo nos has conocido?». Hazla a cada cliente nuevo y apunta la respuesta. Es el dato más fiable que vas a tener.
+Y añade una pregunta que no está en ninguna aplicación: «¿cómo nos has conocido?». Hazla a cada cliente nuevo y apunta la respuesta. Es el dato más fiable que vas a tener. Si prefieres que alguien lo mire por ti, el informe mensual va incluido en [[gestion-de-redes-sociales.html|la gestión de redes sociales]].
 
 ? ¿Qué es un buen porcentaje de interacción?
 No hay una cifra que valga para todos: cambia con el tamaño de la cuenta, el sector y la forma de calcularla. Usa siempre la misma fórmula y fíjate en si sube o baja.
