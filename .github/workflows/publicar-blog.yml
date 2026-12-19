@@ -1,0 +1,42 @@
+# Cada mañana mira si hay entradas del blog con fecha de hoy y las publica.
+# También se puede lanzar a mano: pestaña Actions > Publicar blog > Run workflow.
+name: Publicar blog
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: publicar-blog
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generar las entradas que tocan
+        run: |
+          touch /tmp/nuevas.txt
+          if [ -f _blog/publicar.py ]; then python3 _blog/publicar.py > /tmp/nuevas.txt; cat /tmp/nuevas.txt; fi
+      - name: Guardar y pedir a GitHub Pages que publique
+        id: guardar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add blog sitemap.xml
+          if git diff --cached --quiet; then echo "Hoy no toca nada"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Blog: publicación programada"
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          echo "hecho=si" >> "$GITHUB_OUTPUT"
+      - name: Avisar a Bing y otros buscadores (IndexNow)
+        if: steps.guardar.outputs.hecho == 'si'
+        continue-on-error: true
+        run: |
+          for u in $(cat /tmp/nuevas.txt); do
+            for i in $(seq 30); do curl -sfo /dev/null "$u" && break; sleep 15; done
+            curl -sS -G https://api.indexnow.org/indexnow --data-urlencode "url=$u" --data-urlencode "key=dec14aac187574a0f4492a04f5ae26c0" -w "%{http_code} $u\n"
+          done
