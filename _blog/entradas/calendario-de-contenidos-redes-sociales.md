@@ -55,7 +55,7 @@ Va a pasar. Una semana con más trabajo, una baja, una avería. Tres cosas ayuda
 - **Guarda dos piezas sin fecha.** Algo que valga igual en marzo que en octubre, para el día que falle lo demás.
 - **No recuperes lo perdido.** Publicar cuatro cosas el viernes para compensar no arregla nada. Sigue donde toca.
 - **Deja huecos.** Si pasa algo interesante, entra sin tener que mover la tabla entera.
-A final de mes, dedica unos minutos a ver qué ha funcionado. Con [[metricas-de-instagram|cuatro números de Instagram]] es suficiente para decidir qué repites.
+A final de mes, dedica unos minutos a ver qué ha funcionado. Con [[metricas-de-instagram|cuatro números de Instagram]] es suficiente para decidir qué repites. Y si ves que no te da la vida, aquí está [[gestion-de-redes-sociales.html|qué incluye y cuánto cuesta que te lleven las redes]].
 
 ? ¿Qué herramienta uso para el calendario?
 La que ya abras a diario. Una hoja de cálculo compartida funciona para casi cualquier negocio. Si publicas solo en Instagram y Facebook, Meta Business Suite permite programar las publicaciones gratis.
