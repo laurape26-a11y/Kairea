@@ -186,7 +186,7 @@ def pagina(e, publ):
         "image": {"@type": "ImageObject", "url": img, "width": 1200, "height": 630},
         "datePublished": f, "dateModified": fm, "inLanguage": "es", "wordCount": palabras,
         "articleSection": e['tema'], "mainEntityOfPage": u,
-        "author": {"@type": "Person", "name": "Silvia", "url": D + "#equipo", "worksFor": {"@id": D + "#estudio"}},
+        "author": {"@type": "Person", "name": "Silvia", "url": D + "equipo.html", "worksFor": {"@id": D + "#estudio"}},
         "publisher": {"@id": D + "#estudio"}, "isPartOf": {"@id": D + "blog/#blog"}},
         migas(('Inicio', D), ('Blog', D + 'blog/'), (e['corta'], u)),
         {"@type": "FAQPage", "@id": u + "#preguntas", "mainEntity": [
@@ -221,7 +221,7 @@ def pagina(e, publ):
 {visual}
 </div></div>
 <div class="cuerpo" id="contenido"><div class="w"><nav class="indice" aria-label="Índice del artículo"><h2>En este artículo</h2><ol>{toc}</ol></nav><div class="texto">{cuerpo}
-<div class="firma"><img src="{up}favicon-192.png" width="56" height="56" alt="" loading="lazy"><p><strong>Silvia, de Kairea Estudio</strong><br>Llevamos más de 10 años trabajando en redes, SEO y webs, y aquí contamos lo que vamos aprendiendo. <a href="{up}#equipo">Conoce al equipo</a>.</p></div></div></div></div>
+<div class="firma"><img src="{up}favicon-192.png" width="56" height="56" alt="" loading="lazy"><p><strong>Silvia, de Kairea Estudio</strong><br>Llevamos más de 10 años trabajando en redes, SEO y webs, y aquí contamos lo que vamos aprendiendo. <a href="{up}equipo.html">Conoce al equipo</a>.</p></div></div></div></div>
 </article>
 {sigue}
 <section class="fin" id="contacto"><div class="w">

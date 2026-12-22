@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /webs/
 
 Sitemap: https://kaireaestudio.com/sitemap.xml
