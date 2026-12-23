@@ -34,15 +34,13 @@
   footer{border-top:1px solid var(--line);padding:36px 0;text-align:center;color:var(--crema-dim);font-size:0.85rem;margin-top:60px;}
   footer a{color:var(--crema-dim);text-decoration:underline;text-underline-offset:3px;}
   footer a:hover{color:var(--ambar);}
-  .sello{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 22px;margin-top:22px}.sello p{margin:0}
-.sello .firmas{display:flex;align-items:center;gap:18px}
-.sello .firmas a{position:relative;display:block;padding:0}
-.sello .firmas img{display:block;width:auto;margin:0;transition:opacity .25s}
-.sello .m-k img{height:32px}.sello .m-a img{height:46px}
-.sello .firmas a::after{content:"";position:absolute;inset:0;background:var(--terracota);opacity:0;transition:opacity .25s;-webkit-mask:var(--m) center/100% 100% no-repeat;mask:var(--m) center/100% 100% no-repeat}
-.sello .m-k{--m:url(img/kairea-logo.webp)}.sello .m-a{--m:url(img/alapar-logo.webp)}
-.sello .firmas a:hover img,.sello .firmas a:focus-visible img{opacity:0}.sello .firmas a:hover::after,.sello .firmas a:focus-visible::after{opacity:1}
-.sello i{font:400 1.7rem/1 'Fraunces',serif;color:var(--terracota)}
+  .sello{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2px 14px;margin-top:14px}.sello p{margin:0}
+.sello .firmas{display:flex;align-items:center;gap:10px}
+.sello .firmas a{display:block;padding:6px 0;text-decoration:none}
+.sello .firmas img{display:block;width:auto;margin:0;filter:brightness(0) invert(1)}
+.sello .m-k img{height:19px}.sello .m-a img{height:27px}
+.sello .firmas .por{padding:6px 4px;font:400 1.05rem/1 'Inter',sans-serif;color:#fff;transition:color .2s}
+.sello .firmas:hover .por,.sello .firmas .por:focus-visible{color:var(--terracota)}
 </style>
 </head>
 <body>
@@ -94,7 +92,7 @@
 <footer>
   <div class="wrap">
     Kairea © 2026 · <a href="./">Inicio</a> · <a href="politica-privacidad.html">Privacidad</a> · <a href="politica-cookies.html">Cookies</a>
-    <div class="sello"><p>Diseñado, creado, gestionado y mantenido por</p><div class="firmas"><a class="m-k" href="https://kaireaestudio.com/"><img src="img/kairea-logo.webp" width="420" height="113" alt="Kairea" loading="lazy"></a><i aria-hidden="true">×</i><a class="m-a" href="https://alaparestudio.es/" target="_blank" rel="noopener"><img src="img/alapar-logo.webp" width="286" height="96" alt="Alapar Marketing &amp; Diseño" loading="lazy"></a></div><a class="colab" href="kairea-y-alapar.html">colaboración</a></div>
+    <div class="sello"><p>Diseñado, creado, gestionado y mantenido por</p><div class="firmas"><a class="m-k" href="https://kaireaestudio.com/"><img src="img/kairea-logo.webp" width="420" height="113" alt="Kairea" loading="lazy"></a><a class="por" href="kairea-y-alapar.html" aria-label="Kairea y Alapar, colaboración">×</a><a class="m-a" href="https://alaparestudio.es/" target="_blank" rel="noopener"><img src="img/alapar-logo.webp" width="286" height="96" alt="Alapar Marketing &amp; Diseño" loading="lazy"></a></div></div>
   </div>
 </footer>
 
