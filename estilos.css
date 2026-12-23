@@ -679,11 +679,16 @@ footer{padding:44px 0 30px;position:relative}
 footer .w{gap:20px 48px;align-items:center}
 footer .plogo{margin-right:auto;padding:0}footer img{height:30px}
 footer ul{gap:2px 22px;font-size:.97rem}
-.sello{flex-basis:100%;border-top:1px solid var(--linea-c);padding-top:22px}
-.sello a{display:inline-flex;align-items:baseline;gap:.5em;font-family:'Fraunces',serif;font-size:1.3rem;letter-spacing:-.015em;padding:4px 0}
-.sello i{font-style:normal;color:var(--terracota);filter:brightness(1.35);transition:transform .5s var(--salida);display:inline-block}
-.sello em{font:500 .97rem 'Inter',sans-serif;letter-spacing:0;color:#d8cdbf;margin-left:.3em}
-.sello a:hover{text-decoration:none}.sello a:hover i{transform:rotate(180deg)}
+.sello{flex-basis:100%;border-top:1px solid var(--linea-c);padding-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+.sello p,.sello .colab{font-size:.97rem;color:#d8cdbf}
+.sello .firmas{display:flex;align-items:center;gap:18px}
+.sello .firmas a{position:relative;display:block;padding:0}
+.sello .firmas img{display:block;width:auto;margin:0;transition:opacity .25s}
+.sello .m-k img{height:32px}.sello .m-a img{height:46px}
+.sello .firmas a::after{content:"";position:absolute;inset:0;background:var(--terracota);opacity:0;transition:opacity .25s;-webkit-mask:var(--m) center/100% 100% no-repeat;mask:var(--m) center/100% 100% no-repeat}
+.sello .m-k{--m:url(img/kairea-logo.webp)}.sello .m-a{--m:url(img/alapar-logo.webp)}
+.sello .firmas a:hover img,.sello .firmas a:focus-visible img{opacity:0}.sello .firmas a:hover::after,.sello .firmas a:focus-visible::after{opacity:1}
+.sello i{font:400 1.7rem/1 'Fraunces',serif;color:var(--terracota)}
 footer .c{flex-basis:100%;display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between;align-items:center}
 .mini{width:36px;height:42px}
 .case-sheet .ct{font-size:clamp(2.2rem,4.8vw,4.4rem);font-weight:500;letter-spacing:-.03em;line-height:1}
