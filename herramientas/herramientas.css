@@ -228,3 +228,13 @@
 .ficha-f .subir p{color:#4d4038}.contr small{color:inherit!important}
 .texto .tabla.simple td,.texto .tabla.simple td:nth-child(2),.texto .tabla.simple td:nth-child(3){white-space:normal;min-width:0}.texto .tabla.simple td:nth-child(2){font-weight:500}
 .redes button.candado::after{position:static;transform:none;background:currentColor;height:13px;border-radius:0}
+
+/* letras, vista previa en Google, precio por hora, marca de agua y cartel */
+.hasta{margin-top:14px;font-size:.93rem;font-weight:600;color:#4d4038}
+.bio{font-size:1.15rem;line-height:1.5;overflow-wrap:anywhere;white-space:pre-wrap;background:#2b211c;border-radius:12px;padding:16px 18px}.enls .puesto b{color:var(--ambar)}
+.g{background:#fff;color:#4d5156;border-radius:12px;padding:18px;font-family:Arial,Helvetica,sans-serif;overflow-x:auto}.g-s{display:flex;gap:10px;align-items:center}.g-s i{width:28px;height:28px;border-radius:50%;background:#e4dbce;flex:none}.g-s span{display:block;font-size:14px;line-height:1.35;color:#202124}#gU{font-size:12px;color:#4d5156}#gT{color:#1a0dab;font-size:20px;line-height:1.3;margin:8px 0 4px}#gD{font-size:14px;line-height:1.58}
+.cam .mal{color:#a5310f}.tabla-r{overflow-x:auto;margin-top:16px}.tabla-r table{width:100%;border-collapse:collapse;font-size:.93rem}.tabla-r :is(th,td){text-align:left;padding:9px 14px 9px 0;border-top:1px solid var(--linea-c);vertical-align:top;font-weight:400}.tabla-r thead th{font-weight:600;border:0}.enls .fichas{margin-top:14px}.enls .fichas button{border-color:var(--linea-c)}
+.tareas{display:grid;gap:8px}.tarea{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:8px}.dos-c{grid-template-columns:1fr 1fr}
+.vista{display:block;max-width:100%;max-height:520px;margin:0 auto;border-radius:10px}.hoja{width:100%;max-width:300px;border-radius:4px;box-shadow:0 8px 26px #0006}.vista[hidden],.minis[hidden]{display:none}
+.minis{display:flex;flex-wrap:wrap;gap:8px}.minis img{width:60px;height:60px;object-fit:cover;border-radius:8px;display:block}.minis button{padding:3px;border-radius:11px;border:2px solid transparent}.minis [aria-pressed=true]{border-color:var(--terracota)}
+.panel .cam input[type=file]{max-width:100%}.panel .fichas label:has(input:checked){background:var(--crema);color:var(--ink)}#mias{margin-top:22px}#mias h3{font-size:1.15rem;margin-bottom:8px}#fondoZ{border-radius:12px;padding:14px 16px}
