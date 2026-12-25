@@ -101,7 +101,9 @@
 .fuentes{font-size:.98rem}
 
 /* índice */
-.unica{background:var(--crema);color:var(--ink);padding:clamp(48px,8vh,88px) 0}.unica .w{max-width:1240px}
+.unica{background:var(--crema);color:var(--ink);padding:clamp(48px,8vh,88px) 0}.unica .w{max-width:1240px;display:grid;gap:56px}
+@media(min-width:900px){.unica .w{grid-template-columns:1fr 1fr;gap:64px 5vw}}
+.unica .ent.ent{grid-column:auto;grid-template-columns:1fr;gap:20px;align-content:start}.unica .ent.ent h2{font-size:clamp(1.6rem,2.5vw,2.2rem);line-height:1.1}
 .unica .ent img{border:1px solid var(--linea)}.unica .ent .dato{font-weight:500}
 .unica .ent>div>p:last-child{font-size:1.1rem;line-height:1.6}
 
@@ -112,3 +114,35 @@
  .panel{padding:20px 16px 22px}.vistas{padding:12px 12px 0}.vistas button{padding:8px 12px}.hueco{padding:16px 10px 10px}
  .texto .tabla table{min-width:0}.texto .tabla tbody tr{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}.texto .tabla tbody th,.texto .tabla td:nth-child(4){grid-column:1/-1}.texto .tabla td:nth-child(4)::before{display:none}.texto .tabla td,.texto .tabla td:nth-child(3){white-space:normal}.oferta{padding:24px 22px 26px}.texto .oferta .enlace{margin-left:0}
 }
+
+/* contador de caracteres */
+.redes+.tiras{padding-top:14px}
+.campo{align-items:stretch;justify-content:space-between;gap:7px;text-align:left;min-width:142px}
+.barra{display:block;height:6px;border-radius:6px;background:#54433a;overflow:hidden}.barra i{display:block;height:100%;width:0;background:var(--ambar);border-radius:6px}
+.campo.pasa .barra i{background:#ff8a63}.campo.pasa small{color:#ffb199;font-weight:600}
+.escribe{background:#FFFBF5;color:var(--ink);display:flex;flex-direction:column;min-width:0}
+.escribe textarea{flex:1;width:100%;min-height:300px;border:0;resize:vertical;background:none;color:inherit;font:400 1.15rem/1.6 'Inter',sans-serif;padding:24px 24px 16px}
+.escribe textarea::placeholder{color:#75665b;opacity:1}
+.escribe textarea:focus-visible{outline:3px solid var(--terracota);outline-offset:-3px}
+.cifras{display:grid;grid-template-columns:repeat(6,auto);justify-content:space-between;gap:10px 18px;padding:14px 24px;border-top:1px solid var(--linea)}
+.cifras div{display:flex;flex-direction:column-reverse}.cifras dt{font-size:.88rem}.cifras dd{margin:0;font:500 1.5rem/1.1 'Fraunces',serif;font-variant-numeric:tabular-nums}
+.manos{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 24px 14px}
+.manos button{min-height:44px;padding:8px 16px;border-radius:10px;border:1.5px solid rgba(28,21,18,.35);font-weight:600;font-size:.95rem}
+.manos p{font-size:.93rem;flex:1 1 180px}
+.cabe{padding:14px 24px 20px;border-top:1px solid var(--linea);font-size:.95rem}.cabe p{font-weight:600;margin-bottom:10px}
+.cabe div{display:flex;flex-wrap:wrap;gap:6px}
+.cabe button{min-height:40px;padding:6px 13px;border-radius:9px;background:#e3ecd9;color:#24421b;font-weight:600;font-size:.93rem}
+.cabe button::before{content:"✓ "}.cabe button.pasa{background:#f8d9cd;color:#7c2409}.cabe button.pasa::before{content:"✕ "}
+#resta{font-weight:600;margin-top:6px}#resta.pasa{color:#ffb199}
+#recorta{margin-top:12px}
+.vista-t{background:#fff;color:#1f1f1f;border-radius:14px;padding:16px;font-size:.98rem;line-height:1.45;max-height:380px;overflow:auto;overflow-wrap:anywhere}
+.v-quien{display:flex;gap:9px;align-items:center;margin-bottom:10px}.v-quien .av{width:30px;height:30px;font-size:.85rem}
+.v-txt{white-space:pre-wrap}.v-txt em{font-style:normal;color:#0a55a5}.v-txt s{color:#a5330f;background:#fbe4da}
+.v-txt button{color:#5d5d5d;font-weight:600;min-height:28px;padding:0 4px}.v-txt .ray{margin:7px 0}
+.v-perfil .v-quien{flex-direction:column;align-items:flex-start}.v-perfil .av{width:56px;height:56px;font-size:1.5rem}
+.v-caja{aspect-ratio:16/9;background:#ddd3c6;border-radius:10px;margin-bottom:12px;display:grid;place-items:center}.v-caja i{border:14px solid transparent;border-left:22px solid #fff;margin-left:14px}
+.v-video .v-txt{font-weight:600}
+.v-google{font-family:Arial,Helvetica,sans-serif}.v-tit{font-size:1.2rem;line-height:1.3;color:#1a0dab;margin-bottom:6px;white-space:normal}.v-des{font-size:.9rem;line-height:1.55;color:#474747;white-space:normal}
+.pie-v{font-size:.93rem;line-height:1.45;color:#e2d8ca;margin-top:10px}
+@media(max-width:1000px){.escribe textarea{min-height:210px}}
+@media(max-width:640px){.escribe textarea{padding:18px 16px 12px;font-size:1.08rem}.cifras{grid-template-columns:repeat(3,1fr);padding:14px 16px}.manos{padding:12px 16px 14px}.cabe{padding:14px 16px 18px}.campo{min-width:132px}}
