@@ -49,7 +49,7 @@ Enséñale tu perfil durante cinco segundos a alguien que no conozca tu negocio.
 Después, comprueba que las publicaciones acompañan: si la biografía dice «tartas por encargo» y las últimas nueve fotos son frases, algo no encaja. Para ordenarlo, puedes partir de [[calendario-de-contenidos-redes-sociales|un calendario de contenidos sencillo]].
 
 ? ¿Cuántos caracteres tiene la biografía de Instagram?
-150, contando espacios y emojis. El nombre y los enlaces van en campos aparte y no restan.
+150, contando espacios y emojis. El nombre y los enlaces van en campos aparte y no restan. Puedes medir la tuya con nuestro <a href="../../herramientas/contador-de-caracteres/#instagram-biografia">contador de caracteres</a>.
 ? ¿Cada cuánto conviene cambiarla?
 Cuando cambie algo de verdad: un servicio nuevo, otro horario, una campaña. Revísala una vez al trimestre para asegurarte de que los enlaces funcionan.
 ? ¿Me hace falta una cuenta profesional?

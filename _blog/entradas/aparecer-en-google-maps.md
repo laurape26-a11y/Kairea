@@ -23,7 +23,7 @@ Si vendes solo por internet y nunca ves a tus clientes, [[https://support.google
 
 ## completar | Qué completar | Qué rellenar para que funcione
 - **Horario, también el especial.** Los festivos se cambian aparte. Pocas cosas enfadan más que una persiana bajada con un «Abierto» en el móvil.
-- **Descripción.** Tienes 750 caracteres. Explica qué haces y para quién. Los precios y las ofertas no van aquí.
+- **Descripción.** Tienes 750 caracteres (<a href="../../herramientas/contador-de-caracteres/#google-ficha">puedes contarlos aquí</a>). Explica qué haces y para quién. Los precios y las ofertas no van aquí.
 - **Servicios o productos.** Uno por uno, con una línea de explicación.
 - **Fotos tuyas.** La fachada, para que te reconozcan al llegar, el interior y tu trabajo. Las de banco de imágenes no ayudan a nadie a encontrar la puerta.
 - **Atributos.** Acceso para sillas de ruedas, terraza, pago con tarjeta. Mucha gente filtra por ahí.

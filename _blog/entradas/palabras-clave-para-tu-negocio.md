@@ -39,7 +39,7 @@ Tendrás una lista larga. Pasa cada búsqueda por tres preguntas:
 Agrupa las que quieren decir lo mismo. «Reparar aire acondicionado» y «arreglar aire acondicionado» van en la misma página: si haces dos, compiten entre ellas.
 
 ## donde-ponerlas | Dónde ponerlas | Dónde ponerlas en tu web
-- **En el título de la página,** el que se ve en Google.
+- **En el título de la página,** el que se ve en Google. Comprueba <a href="../../herramientas/contador-de-caracteres/#google-titulo">si se lee entero o lo corta</a>.
 - **En el encabezado principal** y, cuando salga natural, en alguno de los demás.
 - **En el primer párrafo,** con una respuesta clara.
 - **En la dirección,** corta y legible: /reparar-aire-acondicionado/.

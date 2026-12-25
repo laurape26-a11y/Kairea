@@ -29,7 +29,7 @@ La cuarta columna es la que salva el calendario. Casi todo lo que se queda sin p
 1. **Diez minutos para fechas.** Apunta lo que ya sabes que va a pasar: vacaciones, campañas, ferias, el festivo de tu ciudad, el día que llega el género nuevo.
 2. **Quince para temas.** Elige ocho ideas. Si no te salen, en [[que-publicar-en-instagram|qué publicar en Instagram cuando no se te ocurre nada]] tienes doce para empezar.
 3. **Diez para repartir.** Ponles día y formato. Alterna: no dejes tres fotos de producto seguidas.
-4. **Veinte para escribir.** Redacta los textos de un tirón. Sale mejor que de uno en uno, porque no repites la misma frase cada vez.
+4. **Veinte para escribir.** Redacta los textos de un tirón. Sale mejor que de uno en uno, porque no repites la misma frase cada vez. Con nuestro <a href="../../herramientas/contador-de-caracteres/">contador de caracteres</a> ves si caben y cuánto se lee antes del «más».
 5. **Cinco para la lista de fotos.** Mira la cuarta columna y apunta qué tienes que grabar y cuándo.
 Las fotos y los vídeos van aparte. Reserva una mañana y prepara varias piezas seguidas: montar la luz una vez cuesta lo mismo para un vídeo que para cuatro. Antes de programarlas, puedes <a href="../../herramientas/medidas-imagenes-redes-sociales/">ver cómo queda cada foto en las medidas de cada red</a> y descargarla ya recortada.
 
