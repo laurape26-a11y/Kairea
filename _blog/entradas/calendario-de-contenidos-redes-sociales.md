@@ -31,7 +31,7 @@ La cuarta columna es la que salva el calendario. Casi todo lo que se queda sin p
 3. **Diez para repartir.** Ponles día y formato. Alterna: no dejes tres fotos de producto seguidas.
 4. **Veinte para escribir.** Redacta los textos de un tirón. Sale mejor que de uno en uno, porque no repites la misma frase cada vez.
 5. **Cinco para la lista de fotos.** Mira la cuarta columna y apunta qué tienes que grabar y cuándo.
-Las fotos y los vídeos van aparte. Reserva una mañana y prepara varias piezas seguidas: montar la luz una vez cuesta lo mismo para un vídeo que para cuatro.
+Las fotos y los vídeos van aparte. Reserva una mañana y prepara varias piezas seguidas: montar la luz una vez cuesta lo mismo para un vídeo que para cuatro. Antes de programarlas, puedes <a href="../../herramientas/medidas-imagenes-redes-sociales/">ver cómo queda cada foto en las medidas de cada red</a> y descargarla ya recortada.
 
 ## cuanto-publicar | Con qué ritmo | Con qué frecuencia publicar
 La respuesta útil no es un número, es una prueba: piensa en tu peor semana del año y cuenta cuántas publicaciones habrías podido hacer. Ese es tu ritmo. Si es una, que sea una.
@@ -62,4 +62,4 @@ La que ya abras a diario. Una hoja de cálculo compartida funciona para casi cua
 ? ¿Con cuánta antelación hay que planificar?
 Con un mes basta. Las fechas grandes de tu sector, como Navidad o la temporada alta, conviene apuntarlas para todo el año aunque el contenido lo decidas más tarde.
 ? ¿Sirve el mismo calendario para varias redes?
-Sí, con una columna más que diga en qué red sale. Aprovecha el tema y cambia la forma: lo que en Instagram es un carrusel, en LinkedIn puede ser un texto.
+Sí, con una columna más que diga en qué red sale. Aprovecha el tema y cambia la forma: lo que en Instagram es un carrusel, en LinkedIn puede ser un texto. Si llevas la misma foto a varias, revisa <a href="../../herramientas/medidas-imagenes-redes-sociales/">la medida que pide cada una</a>.

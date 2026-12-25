@@ -28,7 +28,7 @@ El último es el más infravalorado. Si tu local cuesta de encontrar, ese vídeo
 ## grabar | Cómo grabar | Cómo grabar con el móvil
 - **Limpia la cámara.** Con la camiseta vale. Es la mejora más barata que existe.
 - **Ponte frente a la ventana,** con la luz dándote a ti o al producto, y apaga los fluorescentes del techo.
-- **Graba en vertical** y deja aire arriba y abajo, porque ahí Instagram coloca botones y texto.
+- **Graba en vertical** y deja aire arriba y abajo, porque ahí Instagram coloca botones y texto. En nuestra herramienta gratuita puedes ver <a href="../../herramientas/medidas-imagenes-redes-sociales/#instagram-reel">qué parte del reel queda tapada</a>.
 - **Apoya el móvil.** Un trípode barato o una pila de libros.
 - **Cuida el sonido.** Si hablas, acércate. Una habitación con cortinas suena mejor que una vacía.
 - **Graba planos de cinco segundos** y corta después. Es más fácil que hacerlo del tirón.
