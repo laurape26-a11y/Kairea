@@ -4,10 +4,16 @@
 'use strict';
 const $=(s,c)=>(c||document).querySelector(s), $$=(s,c)=>Array.from((c||document).querySelectorAll(s));
 const mesa=$('#mesa'); if(!mesa) return;
-const redes=$$('[data-red]').map(s=>({id:s.dataset.red,nombre:s.dataset.nombre,formatos:$$('tr[data-id]',s).map(tr=>({
+K.listo.then(()=>{
+/* lo de pago llega cifrado y se rellena al activar la clave */
+if(K.pro) K.datos.medidas.forEach(m=>{ const tr=$('#'+m.red+' tr[data-id="'+m.id+'"]'); if(!tr) return; delete tr.dataset.pago; tr.dataset.w=m.w; tr.dataset.h=m.h; tr.dataset.vista=m.vista;
+  m.extra.replace(/data-([a-z]+)(?:="([^"]*)")?/g,(_,k,v)=>{ tr.dataset[k]=v||''; }); const c=tr.children; c[1].textContent=m.w+' × '+m.h; c[2].textContent=m.p.replace('.',','); $('.nota-t',tr).textContent=m.nota; const b=$('button',tr); b.removeAttribute('data-pro'); b.classList.remove('candado'); b.textContent='Ver'; });
+else document.addEventListener('kpro',()=>location.reload());
+const redes=$$('[data-red]').map(s=>({id:s.dataset.red,nombre:s.dataset.nombre,formatos:$$('tr[data-id]:not([data-pago])',s).map(tr=>({
   id:s.dataset.red+'-'+tr.dataset.id, red:s.dataset.red, nombre:$('th',tr).textContent.trim(), corto:tr.dataset.corto||$('th',tr).textContent.trim(),
   w:+tr.dataset.w, h:+tr.dataset.h, vista:tr.dataset.vista, zona:tr.dataset.zona?tr.dataset.zona.split(' ').map(Number):null,
-  rejilla:'rejilla' in tr.dataset, cuadrado:'cuadrado' in tr.dataset, sinAvatar:'sinavatar' in tr.dataset, nota:$('.nota-t',tr).textContent.trim(), ajuste:{z:1,x:.5,y:.5,modo:'llenar'}}))}));
+  rejilla:'rejilla' in tr.dataset, cuadrado:'cuadrado' in tr.dataset, sinAvatar:'sinavatar' in tr.dataset, nota:$('.nota-t',tr).textContent.trim(), ajuste:{z:1,x:.5,y:.5,modo:'llenar'}})),
+  pago:$$('tr[data-pago]',s).map(tr=>({nombre:$('th',tr).textContent,corto:tr.dataset.corto,texto:$('button',tr).dataset.pro}))}));
 const todos=redes.flatMap(r=>r.formatos);
 let red=redes[0], f=red.formatos[0], img=null, ejemplo=true, nombre='', vista='app', fondo='borroso', color='#F5EFE6', mini=null;
 
@@ -91,16 +97,16 @@ function rejilla(w){ /* recorte 3:4 centrado, el del perfil de Instagram */
 /* ---------- panel, redes y tiras ---------- */
 function tiras(){
   const t=$('#tiras'); t.replaceChildren(...red.formatos.map(x=>{ const b=el('button','tira2'+(x.vista==='avatar'&&!x.cuadrado?' redonda':'')); b.type='button'; b.dataset.id=x.id;
-    b.append(document.createElement('canvas'),el('span','','<b>'+x.corto+'</b><small>'+x.w+' × '+x.h+'</small>')); return b; })); minis(); marca();
+    b.append(document.createElement('canvas'),el('span','','<b>'+x.corto+'</b><small>'+x.w+' × '+x.h+'</small>')); return b; }),...red.pago.map(x=>{ const b=el('button','tira2 candado'); b.type='button'; b.dataset.pro=x.texto; b.append(el('span','','<b>'+x.corto+'</b><small>Versión completa</small>')); return b; })); minis(); marca();
 }
-function minis(solo){ $$('#tiras .tira2').forEach(b=>{ const x=todos.find(o=>o.id===b.dataset.id); if(solo&&x!==solo) return;
+function minis(solo){ $$('#tiras .tira2[data-id]').forEach(b=>{ const x=todos.find(o=>o.id===b.dataset.id); if(solo&&x!==solo) return;
   const [w,h]=cabe(120,84,x.w,x.h), c=$('canvas',b), d=Math.min(2,devicePixelRatio||1); pinta(c,x,w*d,h*d); c.style.width=w+'px'; c.style.height=h+'px'; }); }
 function marca(){ $$('#redes button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.red===red.id)); $$('#tiras .tira2').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===f.id)); }
 function panel(){
   $('#fNombre').textContent=red.nombre+': '+f.nombre.toLowerCase(); $('#fMedida').textContent=f.w+' × '+f.h; $('#fNota').textContent=f.nota;
   $('#zoom').value=f.ajuste.z; $('#zoomN').textContent=Math.round(f.ajuste.z*100)+' %';
   $$('input[name=modo]',mesa).forEach(i=>i.checked=i.value===f.ajuste.modo); $('#fondoZ').hidden=f.ajuste.modo!=='entera'; $('#color').hidden=fondo!=='color';
-  $('#zipB').textContent='Descargar los '+red.formatos.length+' de '+red.nombre+' (ZIP)'; aviso();
+  $('#zipB').textContent='Todo '+red.nombre+' en un ZIP'; aviso();
 }
 function aviso(){ const a=$('#aviso'); let s=0; if(img&&!ejemplo) s=caja(f,f.w,f.h).s; a.hidden=s<=1.15;
   if(s>1.15) a.textContent='Tu imagen se queda pequeña para este formato: habría que ampliarla '+s.toFixed(1).replace('.',',')+' veces y puede verse borrosa. Si tienes una más grande, usa esa.'; }
@@ -109,11 +115,11 @@ function ala(){ const b=$('#tiras [aria-pressed=true]'), t=$('#tiras'), n=$('#re
   if(b) t.scrollLeft=b.offsetLeft-t.offsetLeft-18; if(n) r.scrollLeft=n.offsetLeft-r.offsetLeft-30; return b; }
 function elige(id,mueveFoco){ const x=todos.find(o=>o.id===id); if(!x) return; const otra=x.red!==red.id; red=redes.find(r=>r.id===x.red); f=x; if(otra) tiras(); else marca(); panel(); monta();
   const b=ala(); if(mueveFoco){ mesa.scrollIntoView({block:'start'}); if(b) b.focus({preventScroll:true}); } try{ history.replaceState(null,'','#'+id); }catch(e){} }
-$('#redes').append(...redes.map(r=>{ const b=el('button','',r.nombre); b.type='button'; b.dataset.red=r.id; return b; }));
+$('#redes').append(...redes.map(r=>{ const b=el('button','',r.nombre); b.type='button'; b.dataset.red=r.id; if(!r.formatos.length){ b.dataset.pro='Las medidas de '+r.nombre+' van en la versión completa: '+r.pago.map(x=>x.corto.toLowerCase()).join(', ')+'.'; b.classList.add('candado'); } return b; }));
 $('#redes').addEventListener('click',e=>{ const b=e.target.closest('button'); if(b) elige(redes.find(r=>r.id===b.dataset.red).formatos[0].id); });
-$('#tiras').addEventListener('click',e=>{ const b=e.target.closest('button'); if(b) elige(b.dataset.id); });
+$('#tiras').addEventListener('click',e=>{ const b=e.target.closest('button'); if(b&&b.dataset.id) elige(b.dataset.id); });
 $('#vistas').addEventListener('click',e=>{ const b=e.target.closest('button'); if(b){ vista=b.dataset.v; monta(); } });
-$$('tr[data-id] button[data-ver]').forEach(b=>{ b.hidden=false; b.addEventListener('click',()=>elige(b.closest('[data-red]').dataset.red+'-'+b.closest('tr').dataset.id,true)); });
+$$('tr[data-id]:not([data-pago]) button[data-ver]').forEach(b=>{ b.hidden=false; b.addEventListener('click',()=>elige(b.closest('[data-red]').dataset.red+'-'+b.closest('tr').dataset.id,true)); });
 
 /* ---------- mover y acercar ---------- */
 function mueve(dx,dy,w,h){ const b=caja(f,w,h), a=f.ajuste; /* se parte de lo que se ve, no del punto guardado */
@@ -155,22 +161,12 @@ addEventListener('paste',e=>{ const a=Array.from(e.clipboardData&&e.clipboardDat
 /* ---------- copiar y descargar ---------- */
 $('#copiar').addEventListener('click',async e=>{ const b=e.currentTarget, t=f.w+' x '+f.h; try{ await navigator.clipboard.writeText(t); b.textContent='Copiado'; }catch(x){ b.textContent=t; } setTimeout(()=>b.textContent='Copiar',1600); });
 const ext=()=>tipo()==='png'?'png':'jpg';
-const blob=x=>new Promise((ok,no)=>pinta(document.createElement('canvas'),x,x.w,x.h).toBlob(b=>b?ok(b):no(new Error('vacío')),'image/'+tipo(),.92));
+const blob=x=>K.blob(pinta(document.createElement('canvas'),x,x.w,x.h),'image/'+tipo(),.92);
 const fich=x=>(nombre?nombre.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40)+'-':'')+x.id+'-'+x.w+'x'+x.h+'.'+ext();
 function baja(b,n){ const a=document.createElement('a'), u=URL.createObjectURL(b); a.href=u; a.download=n; document.body.append(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(u),4000); }
 $('#bajar').addEventListener('click',async()=>{ if(!img) return; try{ baja(await blob(f),fich(f)); dice('Descargada: '+f.nombre+', '+f.w+' × '+f.h+' px.'); }catch(e){ dice('No se ha podido crear la imagen. Prueba con una más pequeña.'); } });
-const T=(()=>{ const t=new Uint32Array(256); for(let n=0;n<256;n++){ let c=n; for(let k=0;k<8;k++) c=c&1?0xEDB88320^(c>>>1):c>>>1; t[n]=c>>>0; } return t; })();
-const crc=d=>{ let c=0xFFFFFFFF; for(let i=0;i<d.length;i++) c=T[(c^d[i])&255]^(c>>>8); return (c^0xFFFFFFFF)>>>0; };
-function zip(fs){ /* sin comprimir: las imágenes ya lo están */
-  const te=new TextEncoder(), partes=[], dir=[]; let pos=0; const d=new Date(), hora=d.getHours()<<11|d.getMinutes()<<5|d.getSeconds()>>1, dia=(d.getFullYear()-1980)<<9|(d.getMonth()+1)<<5|d.getDate();
-  fs.forEach(([n,b])=>{ const nm=te.encode(n), c=crc(b), h=new DataView(new ArrayBuffer(30)), x=new DataView(new ArrayBuffer(46));
-    h.setUint32(0,0x04034b50,true); x.setUint32(0,0x02014b50,true); x.setUint16(4,20,true);
-    [[h,4],[x,6]].forEach(([v,o])=>{ v.setUint16(o,20,true); v.setUint16(o+6,hora,true); v.setUint16(o+8,dia,true); v.setUint32(o+10,c,true); v.setUint32(o+14,b.length,true); v.setUint32(o+18,b.length,true); v.setUint16(o+22,nm.length,true); });
-    x.setUint32(42,pos,true); partes.push(h.buffer,nm,b); dir.push(x.buffer,nm); pos+=30+nm.length+b.length; });
-  const tam=dir.reduce((s,p)=>s+p.byteLength,0), fin=new DataView(new ArrayBuffer(22)); fin.setUint32(0,0x06054b50,true); fin.setUint16(8,fs.length,true); fin.setUint16(10,fs.length,true); fin.setUint32(12,tam,true); fin.setUint32(16,pos,true);
-  return new Blob([...partes,...dir,fin.buffer],{type:'application/zip'}); }
 $('#zipB').addEventListener('click',async e=>{ if(!img) return; const b=e.currentTarget, r=red; b.disabled=true; b.textContent='Preparando…';
-  try{ const fs=[]; for(const x of r.formatos) fs.push([fich(x),new Uint8Array(await (await blob(x)).arrayBuffer())]); baja(zip(fs),'medidas-'+r.id+'-2027.zip'); dice('Descargados los '+fs.length+' formatos de '+r.nombre+'.'); }
+  try{ const fs=[]; for(const x of r.formatos) fs.push([fich(x),await blob(x)]); baja(await K.zip(fs),'medidas-'+r.id+'-2027.zip'); dice('Descargados los '+fs.length+' formatos de '+r.nombre+'.'); }
   catch(x){ dice('No se ha podido crear el ZIP. Descárgalas de una en una.'); } b.disabled=false; panel(); });
 $$('input[name=tipo]',mesa).forEach(i=>i.addEventListener('change',repinta));
 
@@ -179,5 +175,6 @@ let an=0; addEventListener('resize',()=>{ if(innerWidth!==an){ an=innerWidth; mo
 const pide=todos.find(x=>'#'+x.id===location.hash); if(pide){ f=pide; red=redes.find(r=>r.id===f.red); }
 addEventListener('hashchange',()=>elige(location.hash.slice(1)));
 tiras(); panel(); mesa.hidden=false; ala();
-carga(mesa.dataset.ejemplo,()=>{ if(ejemplo){ minis(); monta(); } });
+carga(mesa.dataset.ejemplo,()=>{ if(ejemplo){ minis(); monta(); } }); K.marca();
+});
 })();
