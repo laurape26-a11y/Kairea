@@ -51,7 +51,7 @@ La última fila es la más incómoda y la más útil.
 Y añade una pregunta que no está en ninguna aplicación: «¿cómo nos has conocido?». Hazla a cada cliente nuevo y apunta la respuesta. Es el dato más fiable que vas a tener. Si prefieres que alguien lo mire por ti, el informe mensual va incluido en [[gestion-de-redes-sociales.html|la gestión de redes sociales]].
 
 ? ¿Qué es un buen porcentaje de interacción?
-No hay una cifra que valga para todos: cambia con el tamaño de la cuenta, el sector y la forma de calcularla. Usa siempre la misma fórmula y fíjate en si sube o baja.
+No hay una cifra que valga para todos: cambia con el tamaño de la cuenta, el sector y la forma de calcularla. Usa siempre la misma fórmula y fíjate en si sube o baja. El tuyo lo sacas con nuestra <a href="../../herramientas/calculadora-de-interaccion/">calculadora de interacción</a>.
 ? ¿Dónde veo las estadísticas?
 En la propia aplicación, dentro de tu perfil, si tienes una cuenta profesional. También puedes abrir las de cada publicación por separado.
 ? ¿Por qué ha bajado mi alcance de repente?

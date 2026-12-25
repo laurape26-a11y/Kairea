@@ -22,7 +22,7 @@ Si vendes solo por internet y nunca ves a tus clientes, [[https://support.google
 5. **Verifica.** Google te dirá cómo: por vídeo, teléfono, correo u otro método, según el caso. Hasta que no termines, la ficha no se muestra con normalidad.
 
 ## completar | Qué completar | Qué rellenar para que funcione
-- **Horario, también el especial.** Los festivos se cambian aparte. Pocas cosas enfadan más que una persiana bajada con un «Abierto» en el móvil.
+- **Horario, también el especial.** Los festivos se cambian aparte. Pocas cosas enfadan más que una persiana bajada con un «Abierto» en el móvil. Y para la puerta, aquí puedes hacer <a href="../../herramientas/cartel-horario/">el cartel de horario o de vacaciones</a>.
 - **Descripción.** Tienes 750 caracteres (<a href="../../herramientas/contador-de-caracteres/#google-ficha">puedes contarlos aquí</a>). Explica qué haces y para quién. Los precios y las ofertas no van aquí.
 - **Servicios o productos.** Uno por uno, con una línea de explicación.
 - **Fotos tuyas.** La fachada, para que te reconozcan al llegar, el interior y tu trabajo. Las de banco de imágenes no ayudan a nadie a encontrar la puerta.
@@ -37,7 +37,7 @@ Google ordena los resultados locales combinando tres factores:
 Por eso, si buscas tu negocio desde el mostrador sales el primero y desde la otra punta de la ciudad no. Para saber cómo vas, pregunta a alguien de otro barrio o prueba con búsquedas que incluyan la zona.
 
 ## resenas | Pedir reseñas | Cómo pedir reseñas sin meter la pata
-Pídelas en el momento en que el cliente está contento y pónselo fácil: desde tu ficha puedes sacar un enlace directo para enviarlo por WhatsApp o imprimirlo en un código QR.
+Pídelas en el momento en que el cliente está contento y pónselo fácil: desde tu ficha puedes sacar un enlace directo para enviarlo por WhatsApp o imprimirlo en un código QR. Con nuestra <a href="../../herramientas/enlace-resenas-google/">herramienta para pedir reseñas</a> sacas el código y el mensaje.
 - **No ofrezcas nada a cambio.** Ni descuento ni café. Google lo prohíbe.
 - **No las pidas solo a quien sabes que pondrá cinco estrellas.** Tampoco está permitido filtrar.
 - **Responde a todas.** A las buenas, con algo más que «gracias». A las malas, con calma, los hechos y una solución.

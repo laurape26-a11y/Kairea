@@ -58,7 +58,7 @@ Va a pasar. Una semana con más trabajo, una baja, una avería. Tres cosas ayuda
 A final de mes, dedica unos minutos a ver qué ha funcionado. Con [[metricas-de-instagram|cuatro números de Instagram]] es suficiente para decidir qué repites. Y si ves que no te da la vida, aquí está [[gestion-de-redes-sociales.html|qué incluye y cuánto cuesta que te lleven las redes]].
 
 ? ¿Qué herramienta uso para el calendario?
-La que ya abras a diario. Una hoja de cálculo compartida funciona para casi cualquier negocio. Si publicas solo en Instagram y Facebook, Meta Business Suite permite programar las publicaciones gratis.
+La que ya abras a diario. Una hoja de cálculo compartida funciona para casi cualquier negocio. Si publicas solo en Instagram y Facebook, Meta Business Suite permite programar las publicaciones gratis. Si quieres empezar con ideas puestas, prueba nuestro <a href="../../herramientas/calendario-de-contenidos/">generador de calendario de contenidos</a>.
 ? ¿Con cuánta antelación hay que planificar?
 Con un mes basta. Las fechas grandes de tu sector, como Navidad o la temporada alta, conviene apuntarlas para todo el año aunque el contenido lo decidas más tarde.
 ? ¿Sirve el mismo calendario para varias redes?

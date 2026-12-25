@@ -31,7 +31,7 @@ El del medio es el que más depende de ti. Nadie sabe mejor que tú qué pregunt
 
 ## que-puedes-hacer | Qué puedes hacer tú | Qué puedes hacer tú esta semana
 - **Da de alta Google Search Console.** Es gratis y te dice por qué búsquedas apareces y si hay páginas con problemas.
-- **Pon un título distinto a cada página.** «Inicio» no le dice nada a nadie. «Clínica veterinaria en Getxo» sí.
+- **Pon un título distinto a cada página.** «Inicio» no le dice nada a nadie. «Clínica veterinaria en Getxo» sí. Mira <a href="../../herramientas/vista-previa-google/">cómo se verá en Google</a> antes de publicarlo.
 - **Separa los servicios.** Una página por servicio, con su explicación. Una lista de doce palabras no puede responder a doce búsquedas.
 - **Escribe como busca la gente.** Para eso hay que [[palabras-clave-para-tu-negocio|encontrar las palabras clave de tu negocio]], y se puede hacer gratis.
 - **Enlaza tus páginas entre sí.** Si hablas de un servicio, lleva a su página. Ayuda a quien lee y a Google.

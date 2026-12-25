@@ -39,7 +39,7 @@ No lo conviertas en una lista de palabras. Una actividad y un lugar son suficien
 
 ## errores | Errores frecuentes | Errores que se repiten mucho
 - **Poner solo la dirección de la web, escrita como texto.** Ahí no se puede pulsar. Va en el campo de enlaces.
-- **Cinco líneas de emojis.** Uno ayuda a separar. Cinco hay que descifrarlos.
+- **Cinco líneas de emojis.** Uno ayuda a separar. Cinco hay que descifrarlos. Con las <a href="../../herramientas/letras-para-instagram/">letras especiales</a> pasa igual: una palabra, no la frase entera.
 - **Horarios de otra temporada.** Es peor un horario equivocado que ninguno.
 - **Hashtags en la biografía.** Ocupan sitio y mandan a la gente fuera de tu perfil.
 - **No decir dónde estás.** Si atiendes en persona, es lo segundo que quieren saber. Y asegúrate de que coincide con [[aparecer-en-google-maps|tu ficha de Google Maps]].

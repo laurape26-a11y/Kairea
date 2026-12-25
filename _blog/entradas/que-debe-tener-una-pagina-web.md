@@ -44,7 +44,7 @@ Escríbelo como se lo explicarías a un cliente en el mostrador. De hecho, gráb
 - **Fechas al día.** Un «próximamente» de hace tres años hace pensar que habéis cerrado.
 
 ## tecnica | Lo que no se ve | Lo que no se ve pero se nota
-- **Que cargue rápido.** Casi siempre el problema son las fotos: reduce su tamaño antes de subirlas.
+- **Que cargue rápido.** Casi siempre el problema son las fotos: reduce su tamaño antes de subirlas. Puedes hacerlo con nuestro <a href="../../herramientas/comprimir-imagenes/">compresor de imágenes</a>.
 - **Que se lea en el móvil** sin ampliar, con botones que se puedan pulsar con el dedo.
 - **Que tenga candado.** La dirección debe empezar por https.
 - **Que se pueda usar sin ver la pantalla.** Buen contraste y descripciones en las imágenes. Ayuda a personas con discapacidad visual y también a los buscadores.
