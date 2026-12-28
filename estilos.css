@@ -831,3 +831,7 @@ a,button,summary,label,select,input[type=range],input[type=checkbox],.tira,.obra
 .sello .firmas:hover .por,.sello .firmas .por:focus-visible{color:var(--terracota)}
 footer .c{display:contents}footer .c ul{margin-left:auto;font-size:.9rem;color:#cfc4b6}footer .c p{order:3;flex-basis:100%;font-size:.86rem;color:#cfc4b6}
 @media(max-width:860px){.sello{flex-basis:100%}footer .c ul{margin-left:0}}
+/* El aviso de cookies no tapa los botones */
+.cookie-banner{padding:7px 8px 7px 14px;gap:12px;font-size:.85rem;border-radius:12px;bottom:12px;left:12px}
+.cookie-banner button{padding:8px 14px}
+@media(max-width:860px){.cookie-banner{bottom:8px}}

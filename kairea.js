@@ -44,8 +44,9 @@ const abrirWA = t => window.open('https://wa.me/34624344097?text=' + encodeURICo
   function pinta(){
     const L=lienzo.getBoundingClientRect(), P=punto.getBoundingClientRect();
     const x=P.left-L.left+P.width/2, y=P.top-L.top+P.height/2;
-    [inunda,agujas].forEach(el=>{ el.style.setProperty('--x',x+'px'); el.style.setProperty('--y',y+'px'); });
+    [inunda,agujas].forEach(el=>{ if(!el) return; el.style.setProperty('--x',x+'px'); el.style.setProperty('--y',y+'px'); });
     agujas.style.setProperty('--d',P.width+'px');
+    if(!inunda){ visible=scrollY<portada.offsetHeight*.7; return; }
     const rec=portada.offsetHeight-lienzo.offsetHeight, p=tope((scrollY-portada.offsetTop)/rec,0,1);
     const q=tope(p/.68,0,1), k=q*q*(3-2*q), R=Math.hypot(Math.max(x,L.width-x),Math.max(y,L.height-y))+4;
     inunda.style.setProperty('--r',(P.width/2+(R-P.width/2)*k*k)+'px');

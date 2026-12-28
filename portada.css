@@ -1,0 +1,26 @@
+/* Portada corta: ajustes que solo usan index.html y fuera-de-espana.html */
+.portada{height:auto}
+.lienzo{position:relative}
+.trab.dobla{padding-bottom:clamp(36px,6vh,64px)}
+.bandas{padding-top:clamp(20px,3vh,36px);padding-bottom:clamp(48px,8vh,84px)}
+.caza{border-top:1px solid rgba(245,239,230,.14)}
+.caza .w{align-items:start}
+.caza .kairos{margin-top:12px;max-width:46ch;font-size:1.05rem}
+.caza .kairos em{font-style:normal;color:var(--ambar)}
+.caza .dicho{padding-top:.5em}
+.cierre h3{font:600 1.15rem/1.3 'Inter',sans-serif;letter-spacing:0;margin-top:22px}
+.cierre h2{font-size:clamp(3.4rem,8vw,6.6rem)}
+.cierre .resp{margin:8px 0 0;min-height:3em}
+.cierre .frase{margin:14px 0 24px}
+.cierre .pie{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center}
+@media(max-width:860px){
+ .caza .dicho{min-height:4.6em;padding-top:0}
+ .escena{padding-bottom:72px}
+}
+@media(max-width:860px){.bandas .w{margin-bottom:0}.bandas .cinta{margin-top:18px}.taller .taller-caps{bottom:72px}}
+.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.clin{background:var(--ambar);color:var(--ink);padding:clamp(48px,8vh,84px) 0}
+.clin ul{display:grid;grid-template-columns:repeat(3,1fr);gap:26px clamp(24px,4vw,56px);margin-top:clamp(22px,4vh,38px);list-style:none;padding:0}
+.clin h3{font-family:'Fraunces',serif;font-weight:500;font-size:1.4rem;line-height:1.15;letter-spacing:-.015em}
+.clin li p{margin-top:8px;max-width:38ch}
+@media(max-width:860px){.clin ul{grid-template-columns:1fr;gap:20px}}

@@ -25,15 +25,15 @@ Tampoco es un intercambio de favores. «Tú me etiquetas y yo te etiqueto» est�
 La primera es la más fácil para empezar y no cuesta dinero. Si te falta inspiración, muchas de las ideas de [[que-publicar-en-instagram|qué publicar en Instagram]] se pueden hacer a medias con otro negocio.
 
 ## nuestro-caso | Kairea × Alapar | Nuestro caso: Kairea × Alapar
-La nuestra es de las últimas. Alapar ([[https://alaparestudio.es/|alaparestudio.es]]) es un estudio de marketing y diseño de Huesca que trabaja para empresas y autónomos de toda España. Kairea trabaja en remoto para España, Latinoamérica y el público hispano de Estados Unidos.
+La nuestra es de las últimas. Alapar ([[https://alaparestudio.es/|alaparestudio.es]]) es un estudio de marketing y diseño de Huesca que trabaja para empresas y autónomos de toda España. Kairea trabaja en remoto para Latinoamérica y el público hispano de Estados Unidos.
 Estas son las cosas que compartimos:
 - **La metodología.** Escuchar primero, proponer por escrito y contar lo que se hace. El mismo orden en las dos.
 - **Los recursos creativos.** Ideas, criterio de diseño y contenidos, cuando un proyecto lo necesita.
 - **La tecnología.** Herramientas para planificar, aprobar contenidos y seguir resultados. Lo que mejora una lo aprovecha la otra.
 Y estas, las que no:
 | | Kairea | Alapar |
-| Mercado | España, Latinoamérica y Estados Unidos | España |
-| Precios | En euros y [[fuera-de-espana.html|en dólares]] | En euros |
+| Mercado | Latinoamérica y Estados Unidos | España |
+| Precios | En dólares | En euros |
 | Carácter | Directo y un poco gamberro | Cercano y de aquí al lado |
 | Nombre | Viene de kairós, el momento oportuno | Suena a trabajar a la par |
 | Web | [[index.html|kaireaestudio.com]] | [[https://alaparestudio.es/|alaparestudio.es]] |
@@ -67,6 +67,6 @@ Di claramente quién hace qué. En la web, una página que lo explique y un enla
 ? ¿Una colaboración entre marcas es lo mismo que el co-branding?
 El co-branding es un tipo de colaboración: las dos marcas firman juntas un producto o una campaña. Hay otras que no se ven tanto, como compartir herramientas o recomendarse clientes.
 ? ¿Con cuál de las dos hablo?
-Si tus clientes están en Latinoamérica o Estados Unidos, con Kairea. Si están en España, con la que más te guste: Kairea o [[https://alaparestudio.es/|Alapar]]. Y si están en los dos lados, escribe a cualquiera y vemos qué marca encaja mejor.
+Si tus clientes están en Latinoamérica o Estados Unidos, con Kairea. Si están en España, con [[https://alaparestudio.es/|Alapar]]. Y si están en los dos lados, escribe a cualquiera y vemos qué marca encaja mejor.
 ? ¿Hace falta un contrato para colaborar?
 Para publicar algo juntos suele bastar con dejarlo claro por escrito en un mensaje. Si hay dinero, productos o datos de clientes, sí conviene firmar un acuerdo.

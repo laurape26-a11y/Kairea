@@ -117,7 +117,7 @@ function iniciar(renderer) {
   const huecos = [
     { w: 11.6, h: 0.55, x: 0, y: 7.15, c: C.gris },
     { w: 6.6, h: 3.4, x: -2.35, y: 4.95, c: C.terra },
-    { w: 4.3, h: 3.4, x: 3.45, y: 4.95, img: 'img/melena-redes-portada.webp' },
+    { w: 4.3, h: 3.4, x: 3.45, y: 4.95, img: 'img/colmillo-redes-portada.webp' },
     { w: 4.2, h: 0.42, x: -2.95, y: 5.85, c: C.crema, z: 0.55 },
     { w: 3.1, h: 0.42, x: -3.5, y: 5.2, c: C.crema, z: 0.55 },
     { w: 1.9, h: 0.55, x: -4.0, y: 4.0, c: C.ambar, z: 0.55 },
@@ -137,7 +137,7 @@ function iniciar(renderer) {
     m.userData.hueco = new THREE.Vector3(h.x, h.y, h.z || 0.33);
     m.userData.origen = new THREE.Vector3(h.x + (azar() - .5) * 6, h.y + 14 + azar() * 6, (h.z || 0.33) + (azar() - .5) * 3);
     m.userData.rot = new THREE.Vector3((azar() - .5) * 2.4, (azar() - .5) * 2.4, (azar() - .5) * 3);
-    m.userData.ini = 0.015 + i * 0.016; m.userData.dur = 0.05;
+    m.userData.ini = 0.015 + i * 0.022; m.userData.dur = 0.08;
     return m;
   });
 
@@ -157,7 +157,7 @@ function iniciar(renderer) {
     m.userData.hueco = new THREE.Vector3((col - 1) * 2.78, 7.95 - fila * 2.78, -0.2 + 0.01 * i);
     m.userData.origen = new THREE.Vector3((col - 1) * 2.78 + (azar() - .5) * 8, 18 + azar() * 6, 3 + azar() * 3);
     m.userData.fase = azar() * Math.PI * 2;
-    m.userData.ini = 0.255 + i * 0.012; m.userData.dur = 0.07;
+    m.userData.ini = 0.34 + i * 0.018; m.userData.dur = 0.1;
     const chincheta = new THREE.Mesh(new THREE.SphereGeometry(0.17, 16, 12), mat(i % 2 ? C.terra : C.ambar, { roughness: 0.3 }));
     chincheta.castShadow = true; chincheta.scale.setScalar(0.001); redes.add(chincheta);
     m.userData.chincheta = chincheta;
@@ -181,7 +181,7 @@ function iniciar(renderer) {
     m.userData.rotFin = (azar() - .5) * 0.22;
     m.userData.origen = new THREE.Vector3(x + (azar() - .5) * 4, 16 + azar() * 8, (azar() - .5) * 4);
     m.userData.rot = new THREE.Vector3(azar() * 6 - 3, azar() * 6 - 3, azar() * 4 - 2);
-    m.userData.ini = 0.455 + i * 0.02; m.userData.dur = 0.06;
+    m.userData.ini = 0.62 + i * 0.02; m.userData.dur = 0.08;
     return m;
   });
   const curva = new THREE.CubicBezierCurve3(
@@ -203,7 +203,7 @@ function iniciar(renderer) {
     m.userData.hueco = new THREE.Vector3(-4.9 + i * 1.25, 1.2 + h / 2, 0.45);
     m.userData.origen = new THREE.Vector3(-4.9 + i * 1.25 + (azar() - .5) * 3, 16 + azar() * 6, 2 + azar() * 2);
     m.userData.rot = new THREE.Vector3(azar() * 4 - 2, azar() * 4 - 2, azar() * 4 - 2);
-    m.userData.ini = 0.645 + i * 0.016; m.userData.dur = 0.055;
+    m.userData.ini = 0.64 + i * 0.012; m.userData.dur = 0.08;
     return m;
   });
   const extras = [
@@ -216,7 +216,7 @@ function iniciar(renderer) {
     m.userData.hueco = new THREE.Vector3(...pos);
     m.userData.origen = new THREE.Vector3(pos[0] + (azar() - .5) * 4, 17 + azar() * 5, 3);
     m.userData.rot = new THREE.Vector3(azar() * 4 - 2, azar() * 4 - 2, azar() * 4 - 2);
-    m.userData.ini = 0.72 + i * 0.018; m.userData.dur = 0.055;
+    m.userData.ini = 0.7 + i * 0.012; m.userData.dur = 0.08;
     return m;
   });
   const montables = [...barras, ...extras];
@@ -279,14 +279,10 @@ function iniciar(renderer) {
   /* ---------- Cámara: recorrido por el estudio ---------- */
   const claves = [
     [0.00, [0, 5.2, 26], [0, 4.5, 0]],
-    [0.17, [-1.8, 6, 23.5], [0, 4.6, 0]],
-    [0.25, [22, 6, 27], [22, 5.5, 0]],
-    [0.40, [23.6, 6.6, 25], [22, 5.6, 0]],
-    [0.46, [44, 5.2, 21], [44, 3.6, 0]],
-    [0.61, [42.6, 6, 19.5], [44, 4, 0]],
-    [0.66, [66, 5.2, 25], [66, 4.5, 0]],
-    [0.80, [64.4, 6, 23], [66, 4.6, 0]],
-    [0.92, [35, 30, 98], [35, 9.5, -4]],
+    [0.29, [-1.8, 6, 23.5], [0, 4.6, 0]],
+    [0.38, [22, 6, 27], [22, 5.5, 0]],
+    [0.63, [23.6, 6.6, 25], [22, 5.6, 0]],
+    [0.82, [35, 30, 98], [35, 9.5, -4]],
     [1.00, [35, 27, 90], [35, 10.5, -4]],
   ].map(([p, a, b]) => [p, new THREE.Vector3(...a), new THREE.Vector3(...b)]);
   const posCam = new THREE.Vector3(), mira = new THREE.Vector3(), tmpA = new THREE.Vector3();
@@ -333,7 +329,7 @@ function iniciar(renderer) {
     toques++;
   });
   riel.forEach((b, i) => b.addEventListener('click', () => {
-    const marcas = [0.08, 0.34, 0.54, 0.74, 0.97];
+    const marcas = [0.27, 0.6, 1];
     const r = sec.getBoundingClientRect();
     scrollTo({ top: scrollY + r.top + marcas[i] * (r.height - innerHeight), behavior: 'smooth' });
   }));
@@ -353,7 +349,7 @@ function iniciar(renderer) {
     const p = progreso;
 
     // Capítulos y riel
-    const cap = p < 0.21 ? 0 : p < 0.43 ? 1 : p < 0.63 ? 2 : p < 0.84 ? 3 : 4;
+    const cap = p < 0.33 ? 0 : p < 0.67 ? 1 : 2;
     if (cap !== ultimoCap) {
       caps.forEach((c, i) => c.classList.toggle('activo', i === cap));
       riel.forEach((b, i) => b.setAttribute('aria-current', i === cap ? 'step' : 'false'));
@@ -384,7 +380,7 @@ function iniciar(renderer) {
     interactivos.forEach(m => { const u = m.userData; u.empuje.multiplyScalar(1 - Math.min(1, dt * 3)); u.giro *= 1 - Math.min(1, dt * 2.5); });
 
     // 01 Webs
-    const salidaWeb = tramo(p, 0.2, 0.27);
+    const salidaWeb = tramo(p, 0.31, 0.4);
     bloques.forEach(m => {
       const u = m.userData, t = tramo(p, u.ini, u.ini + u.dur), b = rebote(t);
       m.position.set(lerp(u.origen.x, u.hueco.x, salida(t)), lerp(u.origen.y, u.hueco.y, b), lerp(u.origen.z, u.hueco.z, salida(t))).add(u.empuje);
@@ -410,7 +406,7 @@ function iniciar(renderer) {
       m.rotation.set(u.rot.x * (1 - s), u.rot.y * (1 - s) + u.rotFin * s + Math.sin(tiempo * 7) * u.giro * 0.06, u.rot.z * (1 - s));
       m.visible = t > 0;
     });
-    const tp = suave(tramo(p, 0.53, 0.61));
+    const tp = suave(tramo(p, 0.7, 0.84));
     trazo.geometry.setDrawRange(0, Math.floor(totalIdx * tp / 3) * 3);
     puntos.forEach(a => a.scale.setScalar(Math.max(0.001, rebote(clamp((tp - a.userData.u * 0.96) * 12)) * (tp > 0 ? 1 : 0))));
 
@@ -421,11 +417,11 @@ function iniciar(renderer) {
       m.rotation.set(u.rot.x * (1 - s), u.rot.y * (1 - s) + Math.sin(tiempo * 7) * u.giro * 0.06, u.rot.z * (1 - s));
       m.visible = t > 0;
     });
-    extras[0].rotation.z += tiempo * 0.4 * (p > 0.78 ? 1 : 0);
+    extras[0].rotation.z += tiempo * 0.4 * (p > 0.8 ? 1 : 0);
 
     // 05 Logo de píxeles
     if (pixeles) {
-      const base = tramo(p, 0.83, 0.97);
+      const base = tramo(p, 0.7, 0.94);
       datosPix.forEach((d, i) => {
         const t = tramo(base, d.retraso * 0.75, d.retraso * 0.75 + 0.25), b = rebote(t), s = salida(t);
         dummy.position.set(lerp(d.ini.x, d.fin.x, s), lerp(d.ini.y, d.fin.y, b), lerp(d.ini.z, d.fin.z, s));
