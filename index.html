@@ -237,6 +237,11 @@ function kIsInt(){return document.documentElement.classList.contains('int')}</sc
 <img id="isoSrc" src="img/isologo.webp" alt="" width="208" height="167" hidden>
 <div class="market-flash" id="flash" role="status"></div>
 <div class="cookie-banner" id="cookieBanner" role="region" aria-label="Aviso de cookies"><p>Solo cookies técnicas. <a href="politica-cookies.html">Más detalle</a></p><button id="cookieAcceptBtn" type="button"><span>Entendido</span></button></div>
+<aside class="selloA" id="selloA" aria-label="Descuento por pagar el año" hidden><button type="button" class="selloX" aria-label="Cerrar">×</button><a href="precios.html#redes"><img src="img/isologo.webp" alt="Kairea" width="208" height="167"><b>−30&nbsp;%</b><span>si pagas el año completo</span><small>En redes sociales y en SEO</small><u>Ver precios</u></a></aside>
 <script src="kairea.js"></script>
+<script>(function(){var s=document.getElementById('selloA'),K='kSelloAnual',f=false;try{f=!!localStorage.getItem(K)}catch(e){}if(f)return;
+function sale(){if(f||scrollY<innerHeight*.9)return;f=true;removeEventListener('scroll',sale);s.hidden=false;requestAnimationFrame(function(){requestAnimationFrame(function(){s.classList.add('ve')})})}
+function fin(){try{localStorage.setItem(K,'1')}catch(e){}s.classList.remove('ve');setTimeout(function(){s.hidden=true},350)}
+addEventListener('scroll',sale,{passive:true});s.querySelector('button').addEventListener('click',fin);s.querySelector('a').addEventListener('click',function(){try{localStorage.setItem(K,'1')}catch(e){}});addEventListener('keydown',function(e){if(e.key==='Escape'&&!s.hidden)fin()})})()</script>
 </body>
 </html>
